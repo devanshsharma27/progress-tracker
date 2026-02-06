@@ -1,0 +1,5 @@
+node_modules
+.cph
+.env
+dist
+build
